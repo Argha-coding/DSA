@@ -1,8 +1,7 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st; //you can use stack<char> s; as well
-
+        string st; 
         for(char &ch : s) {
             if(!st.empty()) {
                 int diff = abs(st.back() - ch);
